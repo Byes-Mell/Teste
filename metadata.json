@@ -1,0 +1,5 @@
+{
+  "name": "Discord Bot Dashboard",
+  "description": "A modern dashboard to manage your Discord bot settings and servers.",
+  "requestFramePermissions": []
+}
